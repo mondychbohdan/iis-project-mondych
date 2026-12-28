@@ -1,0 +1,13 @@
+clipspy>=1.0
+owlready2>=0.46
+rdflib>=7.0
+pgmpy>=0.1.25
+simpful>=2.12
+ortools>=9.8
+scikit-learn>=1.4
+minisom>=2.3
+matplotlib>=3.8
+networkx>=3.2
+pandas>=2.2
+shap>=0.44
+jupyter>=1.0
